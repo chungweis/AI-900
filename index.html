@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-900 考試準備方向 - 衝刺手冊</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap');
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .azure-gradient {
+            background: linear-gradient(135deg, #0078d4 0%, #001f6d 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+        .correct { background-color: #d1fae5; border-color: #10b981; }
+        .incorrect { background-color: #fee2e2; border-color: #ef4444; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Header / Hero -->
+    <header class="azure-gradient text-white py-12 px-6 text-center shadow-lg">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">AI-900 考試衝刺速成手冊</h1>
+            <p class="text-xl opacity-90">Microsoft Azure AI Fundamentals 必勝指南</p>
+            <div class="mt-8 flex flex-wrap justify-center gap-4 text-sm md:text-base">
+                <a href="#basics" class="bg-white text-blue-700 px-6 py-2 rounded-full font-bold hover:bg-blue-50 transition">基本觀念</a>
+                <a href="#services" class="bg-white text-blue-700 px-6 py-2 rounded-full font-bold hover:bg-blue-50 transition">Azure 服務</a>
+                <a href="#openai" class="bg-white text-blue-700 px-6 py-2 rounded-full font-bold hover:bg-blue-50 transition">OpenAI</a>
+                <a href="#responsible" class="bg-white text-blue-700 px-6 py-2 rounded-full font-bold hover:bg-blue-50 transition">負責之 AI</a>
+                <a href="#quiz-section" class="bg-yellow-400 text-blue-900 px-6 py-2 rounded-full font-bold hover:bg-yellow-300 transition">模擬考題</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-12">
+
+        <!-- 1. AI 基本觀念 -->
+        <section id="basics" class="mb-16">
+            <h2 class="text-3xl font-bold border-l-8 border-blue-600 pl-4 mb-8">一、AI 基本觀念（必考）</h2>
+            <div class="overflow-x-auto shadow-sm rounded-xl">
+                <table class="w-full text-left bg-white">
+                    <thead class="bg-blue-600 text-white">
+                        <tr>
+                            <th class="p-4">類型</th>
+                            <th class="p-4">用途</th>
+                            <th class="p-4">常見題目關鍵字</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100">
+                        <tr class="hover:bg-slate-50">
+                            <td class="p-4 font-bold">機器學習 (ML)</td>
+                            <td class="p-4">預測、分類、回歸</td>
+                            <td class="p-4 text-blue-600">預測銷售量、房價、異常偵測</td>
+                        </tr>
+                        <tr class="hover:bg-slate-50">
+                            <td class="p-4 font-bold">電腦視覺 (Vision)</td>
+                            <td class="p-4">影像分析</td>
+                            <td class="p-4 text-blue-600">OCR、物件偵測、人臉識別</td>
+                        </tr>
+                        <tr class="hover:bg-slate-50">
+                            <td class="p-4 font-bold">NLP</td>
+                            <td class="p-4">文字理解</td>
+                            <td class="p-4 text-blue-600">郵件分類、情感分析、翻譯</td>
+                        </tr>
+                        <tr class="hover:bg-slate-50">
+                            <td class="p-4 font-bold">語音 AI</td>
+                            <td class="p-4">語音轉換</td>
+                            <td class="p-4 text-blue-600">語音轉文字、字幕、逐字稿</td>
+                        </tr>
+                        <tr class="hover:bg-slate-50">
+                            <td class="p-4 font-bold">生成式 AI</td>
+                            <td class="p-4">內容生成</td>
+                            <td class="p-4 text-blue-600">ChatGPT、DALL·E、摘要、程式碼</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 2. Azure AI 服務 -->
+        <section id="services" class="mb-16">
+            <h2 class="text-3xl font-bold border-l-8 border-blue-600 pl-4 mb-8">二、Azure AI 服務（超高頻）</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Vision -->
+                <div class="bg-white p-6 rounded-2xl shadow-md card-hover border-t-4 border-blue-500">
+                    <div class="text-blue-500 text-3xl mb-4"><i class="fas fa-eye"></i></div>
+                    <h3 class="text-xl font-bold mb-2">Azure Vision</h3>
+                    <ul class="text-sm space-y-2 text-slate-600">
+                        <li>• <span class="text-blue-700 font-bold">OCR</span>：從圖片讀取文字</li>
+                        <li>• <span class="text-blue-700 font-bold">物件偵測</span>：Bounding Box 位置</li>
+                        <li>• <span class="text-blue-700 font-bold">標題 (Caption)</span>：描述圖內容</li>
+                        <li>• <span class="text-blue-700 font-bold">臉部</span>：分析特徵/情緒</li>
+                    </ul>
+                </div>
+                <!-- Document Intelligence -->
+                <div class="bg-white p-6 rounded-2xl shadow-md card-hover border-t-4 border-green-500">
+                    <div class="text-green-500 text-3xl mb-4"><i class="fas fa-file-invoice"></i></div>
+                    <h3 class="text-xl font-bold mb-2">Document Intelligence</h3>
+                    <p class="text-sm text-slate-500 mb-2">(原 Form Recognizer)</p>
+                    <p class="text-sm text-slate-600 font-bold bg-green-50 p-2 rounded">必考關鍵字：發票、收據、表單、結構化資料</p>
+                </div>
+                <!-- Speech -->
+                <div class="bg-white p-6 rounded-2xl shadow-md card-hover border-t-4 border-yellow-500">
+                    <div class="text-yellow-500 text-3xl mb-4"><i class="fas fa-microphone"></i></div>
+                    <h3 class="text-xl font-bold mb-2">Azure Speech</h3>
+                    <ul class="text-sm space-y-2 text-slate-600">
+                        <li>• <span class="font-bold">Speech to Text</span> (STT)</li>
+                        <li>• <span class="font-bold">Text to Speech</span> (TTS)</li>
+                        <li>• <span class="font-bold">即時字幕</span> (Caption)</li>
+                    </ul>
+                </div>
+                <!-- Language -->
+                <div class="bg-white p-6 rounded-2xl shadow-md card-hover border-t-4 border-purple-500">
+                    <div class="text-purple-500 text-3xl mb-4"><i class="fas fa-language"></i></div>
+                    <h3 class="text-xl font-bold mb-2">Azure Language</h3>
+                    <ul class="text-sm space-y-2 text-slate-600">
+                        <li>• 情感分析 (Sentiment)</li>
+                        <li>• 關鍵字擷取</li>
+                        <li>• 聊天機器人 (CLU/QA)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Azure OpenAI -->
+        <section id="openai" class="mb-16 bg-blue-900 text-white p-10 rounded-3xl shadow-xl">
+            <h2 class="text-3xl font-bold mb-8 flex items-center">
+                <i class="fas fa-bolt text-yellow-400 mr-4"></i> 三、Azure OpenAI（超級高頻）
+            </h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 border-b border-blue-700 pb-2">必考模型對應</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between bg-blue-800 p-4 rounded-xl">
+                            <span class="font-mono">GPT-4 / GPT-35</span>
+                            <span class="text-blue-200">對話、摘要、寫作</span>
+                        </div>
+                        <div class="flex items-center justify-between bg-blue-800 p-4 rounded-xl">
+                            <span class="font-mono">DALL·E</span>
+                            <span class="text-blue-200">文字生圖</span>
+                        </div>
+                        <div class="flex items-center justify-between bg-blue-800 p-4 rounded-xl">
+                            <span class="font-mono">Whisper</span>
+                            <span class="text-blue-200">語音轉文字 (多語)</span>
+                        </div>
+                        <div class="flex items-center justify-between bg-blue-800 p-4 rounded-xl">
+                            <span class="font-mono">Embeddings</span>
+                            <span class="text-blue-200">向量搜尋 / RAG</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-blue-800 p-6 rounded-2xl border border-blue-600">
+                    <h3 class="text-xl font-bold mb-4">提示工程 (Prompt Engineering)</h3>
+                    <div class="space-y-3">
+                        <p><strong class="text-yellow-400">Temperature：</strong> 創意程度。低 = 穩定一致；高 = 隨機創意。</p>
+                        <p><strong class="text-yellow-400">Tokens：</strong> 計算單位。文字/語法片段。</p>
+                        <p><strong class="text-yellow-400">Stop Sequence：</strong> 讓模型停止產生的字串。</p>
+                        <div class="mt-4 p-4 bg-blue-900 rounded-lg text-sm italic">
+                            💡 考題技巧：若想讓客服回覆「更穩定」，請將 Temperature 設低。
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Responsible AI -->
+        <section id="responsible" class="mb-16">
+            <h2 class="text-3xl font-bold border-l-8 border-red-500 pl-4 mb-8">四、Responsible AI（每次必考）</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-6 text-center">
+                <div class="bg-white p-6 rounded-xl shadow border-b-4 border-red-500 card-hover">
+                    <div class="text-3xl mb-2">⚖️</div>
+                    <div class="font-bold">Fairness</div>
+                    <div class="text-sm text-slate-500">公平性</div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow border-b-4 border-red-500 card-hover">
+                    <div class="text-3xl mb-2">🛡️</div>
+                    <div class="font-bold">Reliability & Safety</div>
+                    <div class="text-sm text-slate-500">可靠與安全</div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow border-b-4 border-red-500 card-hover">
+                    <div class="text-3xl mb-2">🔒</div>
+                    <div class="font-bold">Privacy & Security</div>
+                    <div class="text-sm text-slate-500">隱私安全</div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow border-b-4 border-red-500 card-hover">
+                    <div class="text-3xl mb-2">🤝</div>
+                    <div class="font-bold">Inclusiveness</div>
+                    <div class="text-sm text-slate-500">包容性</div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow border-b-4 border-red-500 card-hover">
+                    <div class="text-3xl mb-2">🔍</div>
+                    <div class="font-bold">Transparency</div>
+                    <div class="text-sm text-slate-500">透明性</div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow border-b-4 border-red-500 card-hover">
+                    <div class="text-3xl mb-2">🧑‍⚖️</div>
+                    <div class="font-bold">Accountability</div>
+                    <div class="text-sm text-slate-500">責任制</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 20-Question Mock Quiz -->
+        <section id="quiz-section" class="mb-16 py-12 border-t-2 border-slate-200">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-8 gap-4">
+                <h2 class="text-3xl font-bold border-l-8 border-yellow-500 pl-4">🎯 AI-900 模擬考題庫 (20 題)</h2>
+                <div id="quiz-score" class="bg-blue-600 text-white px-6 py-2 rounded-full font-bold shadow-md">
+                    目前分數: 0 / 20
+                </div>
+            </div>
+            
+            <div id="quiz-container" class="space-y-6">
+                <!-- Questions will be injected here via JS -->
+            </div>
+            
+            <div class="mt-12 text-center">
+                <button onclick="resetQuiz()" class="bg-slate-800 text-white px-10 py-3 rounded-full font-bold hover:bg-slate-700 shadow-lg transition">
+                    重新挑戰
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-900 text-slate-400 py-12 text-center text-sm">
+        <p class="mb-2">AI-900 Microsoft Azure AI Fundamentals 衝刺教材</p>
+        <p>南華大學資管系 張仲瑋教授 專業指導</p>
+    </footer>
+
+    <script>
+        // Quiz Data
+        const questions = [
+            { q: "當您需要預測明年的銷售業績數值時，應使用哪種機器學習類型？", a: ["分類 (Classification)", "回歸 (Regression)", "聚類 (Clustering)", "強化學習"], c: 1, r: "回歸用於預測連續的數值（如價格、業績）。" },
+            { q: "哪一項 Microsoft Responsible AI 原則要求系統應具備抗干擾能力並能安全運行？", a: ["公平性 (Fairness)", "透明性 (Transparency)", "可靠與安全 (Reliability & Safety)", "包容性"], c: 2, r: "可靠與安全強調系統在意外情況下的表現與安全性。" },
+            { q: "您希望從一堆紙本發票中擷取金額與日期，應選擇哪項服務？", a: ["Azure Vision", "Azure Language", "Azure Document Intelligence", "Azure OpenAI"], c: 2, r: "Document Intelligence 專門用於從結構化文件中擷取資料。" },
+            { q: "Azure OpenAI 中的哪一個模型最適合用來生成高品質的 Logo 圖片？", a: ["GPT-4", "Whisper", "DALL·E", "Embeddings"], c: 2, r: "DALL·E 是專門的圖像生成模型。" },
+            { q: "若要將長篇會議記錄自動生成摘要，應優先選用哪個服務？", a: ["Azure Speech", "Azure OpenAI (GPT-4)", "Azure Vision", "Document Intelligence"], c: 1, r: "GPT 模型在文字摘要任務上表現最優。" },
+            { q: "在機器學習流程中，將資料分為訓練集與測試集的主要目的是什麼？", a: ["節省運算成本", "評估模型在未知資料上的表現", "讓資料量變少", "讓模型運行更快"], c: 1, r: "分割資料是為了驗證模型的泛化能力。" },
+            { q: "Azure Vision 的哪項功能可以偵測圖片中「汽車」的位置並標註方框？", a: ["OCR", "Object Detection (物件偵測)", "Captioning", "Face Recognition"], c: 1, r: "物件偵測會提供物體的 Bounding Box 位置。" },
+            { q: "哪一個參數可以控制 Azure OpenAI 模型回覆的隨機性與創造力？", a: ["Tokens", "Stop Sequence", "Temperature", "Top-P"], c: 2, r: "Temperature 越高回覆越隨機，越低則越穩定一致。" },
+            { q: "當 AI 系統因為訓練資料不均，導致對特定族群產生差別待遇時，違反了哪項原則？", a: ["公平性 (Fairness)", "責任制 (Accountability)", "隱私安全", "透明性"], c: 0, r: "公平性確保 AI 對所有人都一視同仁。" },
+            { q: "Whisper 模型的主要用途是什麼？", a: ["生成程式碼", "生成圖片", "語音轉文字與翻譯", "情感分析"], c: 2, r: "Whisper 是 OpenAI 的強大語音轉文字模型。" },
+            { q: "若要判斷客戶評論是正評還是負評，應選用 Azure Language 的哪項功能？", a: ["關鍵字擷取", "情感分析 (Sentiment Analysis)", "實體辨識", "問答系統"], c: 1, r: "情感分析用於判斷文字的情緒傾向。" },
+            { q: "在回歸模型評估中，RMSE 代表什麼意義？", a: ["預測的準確率", "預測值與實際值之間的平均偏差", "模型的複雜度", "資料的重複性"], c: 1, r: "RMSE 用於衡量預測誤差的大小。" },
+            { q: "若要實作一個能自動回答常見問題 (FAQ) 的聊天機器人，最合適的服務組合是？", a: ["Vision + OpenAI", "Language (Question Answering)", "Speech + Vision", "Document Intelligence"], c: 1, r: "Language 服務包含專門的問答 (QA) 功能。" },
+            { q: "關於 AI 系統的「責任制 (Accountability)」，下列描述正確的是？", a: ["模型應隨時公開原始碼", "必須保護使用者個資", "設計者應對系統行為負責並接受監督", "系統應對所有人免費"], c: 2, r: "責任制強調人對系統輸出的最終責任。" },
+            { q: "哪種服務可以協助視障人士將網頁上的文字朗讀出來？", a: ["Speech to Text", "Text to Speech (TTS)", "OCR", "Translation"], c: 1, r: "TTS 將文字轉換為語音。" },
+            { q: "在 Azure OpenAI 中，Embeddings 模型主要用於什麼場景？", a: ["生成對話", "語音辨識", "相似性搜尋與 RAG", "圖片描述"], c: 2, r: "Embeddings 將文字轉為向量，用於計算語意相似度。" },
+            { q: "如果您要開發一個能辨識停車場進出車牌的系統，最核心的 Vision 功能是？", a: ["OCR", "Face Identification", "Tagging", "Image Analysis"], c: 0, r: "車牌辨識需要使用 OCR 從影像中提取文字。" },
+            { q: "下列何者屬於 NLP (自然語言處理) 的應用？", a: ["預測明年房價", "從照片中移除背景", "將英文文件翻譯成中文", "偵測信用卡異常盜刷"], c: 2, r: "翻譯涉及語言的理解與生成，屬於 NLP。" },
+            { q: "在 Responsible AI 中，提供「AI 為何做出此決策」的說明，符合哪項原則？", a: ["包容性", "透明性 (Transparency)", "公平性", "隱私安全"], c: 1, r: "透明性確保使用者理解 AI 的運作邏輯。" },
+            { q: "哪種機器學習評估指標最常被用來判斷「垃圾郵件分類器」的總體準確程度？", a: ["MAE", "R2", "Accuracy (準確率)", "RMSE"], c: 2, r: "分類模型常用 Accuracy 評估。" }
+        ];
+
+        let score = 0;
+        let answered = new Set();
+
+        function loadQuiz() {
+            const container = document.getElementById('quiz-container');
+            container.innerHTML = questions.map((q, i) => `
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 transition-all" id="q-card-${i}">
+                    <p class="font-bold text-lg mb-4 text-slate-800">${i + 1}. ${q.q}</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                        ${q.a.map((option, oi) => `
+                            <button onclick="checkAnswer(${i}, ${oi})" 
+                                    id="btn-${i}-${oi}"
+                                    class="text-left p-3 rounded-xl border border-slate-200 hover:bg-slate-50 transition-colors text-sm">
+                                ${option}
+                            </button>
+                        `).join('')}
+                    </div>
+                    <div id="feedback-${i}" class="mt-4 text-sm hidden p-3 rounded-lg"></div>
+                </div>
+            `).join('');
+        }
+
+        window.checkAnswer = function(qi, ai) {
+            if (answered.has(qi)) return;
+            
+            answered.add(qi);
+            const q = questions[qi];
+            const feedback = document.getElementById(`feedback-${qi}`);
+            const card = document.getElementById(`q-card-${qi}`);
+            
+            feedback.classList.remove('hidden');
+            
+            if (ai === q.c) {
+                score++;
+                document.getElementById(`btn-${qi}-${ai}`).classList.add('correct', 'font-bold');
+                feedback.innerHTML = `<span class="text-green-700 font-bold">✅ 答對了！</span> ${q.r}`;
+                feedback.classList.add('bg-green-50');
+            } else {
+                document.getElementById(`btn-${qi}-${ai}`).classList.add('incorrect');
+                document.getElementById(`btn-${qi}-${q.c}`).classList.add('correct', 'font-bold');
+                feedback.innerHTML = `<span class="text-red-700 font-bold">❌ 答錯了。</span> ${q.r}`;
+                feedback.classList.add('bg-red-50');
+            }
+            
+            updateScore();
+        }
+
+        function updateScore() {
+            document.getElementById('quiz-score').innerText = `目前分數: ${score} / 20`;
+        }
+
+        window.resetQuiz = function() {
+            score = 0;
+            answered.clear();
+            updateScore();
+            loadQuiz();
+            document.getElementById('quiz-section').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Initialize
+        window.onload = function() {
+            loadQuiz();
+            
+            // Smooth scroll for nav links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        };
+    </script>
+</body>
+</html>
